@@ -1,0 +1,26 @@
+.cfg-nav-btn { color: #4b5563; }
+.cfg-nav-btn:hover:not(.active) { background-color: rgba(243, 241, 236, 0.55); color: #3C3E4A; }
+.cfg-nav-btn.active { background-color: #B6B8AB; color: #3C3E4A; }
+
+.cfg-switch { background-color: #B6B8AB; }
+.cfg-switch::after { background-color: #F3F1EC; }
+.cfg-switch:checked { background-color: #3C3E4A; }
+
+/* Hover en tarjetas de apariencia dentro del modo claro */
+#btn-tema-claro,
+#btn-tema-oscuro {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+#btn-tema-claro:hover,
+#btn-tema-oscuro:hover {
+    border-color: #3C3E4A !important;
+    background-color: rgba(224, 223, 210, 0.45) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(60, 62, 74, 0.12);
+}
+
+#btn-tema-claro:hover > div:first-child,
+#btn-tema-oscuro:hover > div:first-child {
+    border-color: rgba(60, 62, 74, 0.45) !important;
+}
