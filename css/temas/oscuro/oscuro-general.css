@@ -1,0 +1,266 @@
+/* oscuro-general.css: paleta Midnight / Slate / Moss / Ivory para Daiky */
+
+:root {
+    --bg-garden: #1A1D26;
+    --bg-ivory: #232734;
+    --border-moss: #363C4E;
+    --text-midnight: #F3F1EC;
+    --text-slate: #9FA6B8;
+    --text-smoke: #7D8599;
+}
+
+body {
+    background-color: #1A1D26 !important;
+    color: #F3F1EC !important;
+}
+
+/* --- FONDOS GENERALES --- */
+.bg-\[\#E0DFD2\],
+.bg-\[\#E0DFD2\]\/50,
+.bg-\[\#E0DFD2\]\/60,
+.bg-\[\#E0DFD2\]\/70,
+.bg-\[\#E0DFD2\]\/80 {
+    background-color: #1A1D26 !important;
+}
+
+.bg-\[\#F3F1EC\],
+.card-ivory {
+    background-color: #232734 !important;
+    border-color: #363C4E !important;
+    color: #F3F1EC !important;
+}
+
+.bg-\[\#E8E6DA\] {
+    background-color: #1F2330 !important;
+}
+
+/* --- BORDES --- */
+/* divisores internos en modo oscuro */
+.divide-\[\#B6B8AB\] > :not([hidden]) ~ :not([hidden]),
+.divide-\[\#B6B8AB\]\/50 > :not([hidden]) ~ :not([hidden]) {
+    border-color: #363C4E !important;
+}
+
+.border-\[\#B6B8AB\],
+.border-\[\#B6B8AB\]\/50,
+.border-\[\#9FA396\] {
+    border-color: #363C4E !important;
+}
+
+/* --- TEXTOS --- */
+.text-\[\#3C3E4A\],
+.text-\[\#3C3E4A\]\/90 {
+    color: #F3F1EC !important;
+}
+
+.text-\[\#64748b\],
+.text-\[\#8E9285\] {
+    color: #9FA6B8 !important;
+}
+
+/* --- NAVEGACIÓN LATERAL --- */
+.nav-btn {
+    color: #9FA6B8 !important;
+}
+
+.nav-btn:hover:not(.active) {
+    background-color: #2C3142 !important;
+    color: #F3F1EC !important;
+}
+
+.nav-btn.active {
+    background-color: #32384C !important;
+    color: #F3F1EC !important;
+    border-color: #464E68 !important;
+}
+
+/* --- TARJETA DE FALLAS REPORTADAS (ACENTO MOSS) --- */
+.card-fallas-moss {
+    background-color: #B6B8AB !important;
+    border-color: #9FA396 !important;
+}
+
+.card-fallas-moss p,
+.card-fallas-moss span {
+    color: #1A1D26 !important;
+}
+
+/* --- INPUTS, SELECTS, HOVERS Y SCROLLBAR --- */
+input, select {
+    background-color: #1A1D26 !important;
+    color: #F3F1EC !important;
+    border-color: #363C4E !important;
+    color-scheme: dark;
+}
+
+.hover\:bg-\[\#D8D6C8\]:hover,
+.hover\:bg-\[\#E0DFD2\]:hover,
+.hover\:bg-\[\#E0DFD2\]\/50:hover {
+    background-color: #2C3142 !important;
+}
+
+::-webkit-scrollbar-track { background: #1A1D26 !important; }
+::-webkit-scrollbar-thumb { background: #363C4E !important; }
+
+/* --- VISTA REPORTES --- */
+#reportes-list .bg-\[\#F6E3D5\] {
+    background-color: #38241B !important;
+    border-color: rgba(198, 114, 59, 0.5) !important;
+    color: #F2B58D !important;
+}
+
+/* --- VISTA HISTORIAL (ACENTOS MOSS / BLANCO) --- */
+/* hover limpio en los botones de filtro (sin remarcar el borde) */
+#view-historial .filter-tab:not(.bg-\[\#3C3E4A\]):hover {
+    background-color: #2E3446 !important;
+    border-color: #363C4E !important;
+    color: #F3F1EC !important;
+}
+
+/* filtro activo en Moss */
+#view-historial .filter-tab.bg-\[\#3C3E4A\] {
+    background-color: #B6B8AB !important;
+    color: #1A1D26 !important;
+    border-color: #B6B8AB !important;
+}
+
+#view-historial .filter-tab.bg-\[\#3C3E4A\]:hover {
+    background-color: #C7C9BD !important;
+    border-color: #C7C9BD !important;
+}
+
+/* botón Exportar Excel en Moss */
+#view-historial button[onclick*="exportarExcel"] {
+    background-color: #B6B8AB !important;
+    color: #1A1D26 !important;
+}
+
+#view-historial button[onclick*="exportarExcel"]:hover {
+    background-color: #C7C9BD !important;
+}
+/* tabla con mayor presencia del color Moss */
+#view-historial .card-ivory {
+    border-color: rgba(182, 184, 171, 0.35) !important;
+}
+
+#view-historial thead tr {
+    background-color: rgba(182, 184, 171, 0.16) !important;
+    border-bottom-color: rgba(182, 184, 171, 0.35) !important;
+    color: #E0DFD2 !important;
+}
+
+#historial-tbody {
+    border-color: rgba(182, 184, 171, 0.18) !important;
+}
+
+#historial-tbody tr:hover {
+    background-color: rgba(182, 184, 171, 0.1) !important;
+}
+
+/* etiquetas de equipo en Moss con texto blanco como en la paleta */
+#historial-tbody span.bg-\[\#E0DFD2\] {
+    background-color: #B6B8AB !important;
+    border-color: #9FA396 !important;
+    color: #1A1D26 !important;
+}
+/* estado "En Uso" más luminoso sobre fondo oscuro */
+#historial-tbody .text-\[\#2e7d32\] {
+    color: #86c77c !important;
+}
+
+/* Botón "+ Nuevo Equipo" en beige medio (cálido, sin encandilar ni verse opaco) */
+#view-equipos button[onclick*="crearNuevoEquipo"] {
+    background-color: #C8C6BA !important;
+    color: #1A1D26 !important;
+    border: 1px solid #A9A79B !important;
+}
+
+#view-equipos button[onclick*="crearNuevoEquipo"]:hover {
+    background-color: #D6D4C9 !important;
+    color: #1A1D26 !important;
+}
+
+#view-equipos button[onclick*="crearNuevoEquipo"] svg {
+    color: #1A1D26 !important;
+}
+
+/* Mensajes toast flotantes en modo oscuro: beige suave con texto oscuro */
+body #toast-container > div,
+body #toast-container > div > div {
+    background-color: #c1c1b6 !important;
+    color: #1A1D26 !important;
+    border-color: #B4B0A2 !important;
+}
+
+body #toast-container svg {
+    color: #1A1D26 !important;
+    stroke: #1A1D26 !important;
+}
+/* Selección de texto más suave en modo oscuro */
+body ::selection,
+body input::selection,
+body textarea::selection {
+    background-color: rgba(123, 143, 99, 0.35) !important;
+    color: #F3F1EC !important;
+}
+
+body ::-moz-selection,
+body input::-moz-selection,
+body textarea::-moz-selection {
+    background-color: rgba(123, 143, 99, 0.35) !important;
+    color: #F3F1EC !important;
+}
+
+.reporte-autor-pill {
+    font-size: 11px;
+    font-weight: 600;
+    color: #F2B58D;
+    background-color: #66493c;
+    border: 1px solid rgba(137, 103, 80, 0.5);
+    padding: 2px 9px;
+    border-radius: 9999px;
+}
+
+/* Quitar fondo y borde a los selectores de hora dentro de la cápsula en modo oscuro */
+body .daiky-time-pill {
+    background-color: rgba(182, 184, 171, 0.16) !important;
+    border-color: rgba(182, 184, 171, 0.38) !important;
+}
+
+body .daiky-time-pill select {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0.05rem 0.15rem !important;
+    color: #e8ece0 !important;
+}
+/* Flechitas de acceso rápido en las tarjetas de Inicio en tono Ivory (#F3F1EC) */
+body #view-inicio .daiky-metric-cell svg,
+body #view-inicio .daiky-metric-cell svg * {
+    color: #f7f6f2 !important;
+    stroke: #ffffff !important;
+}
+
+/* Botones directos del modal en modo oscuro */
+#btn-direct-desvincular {
+    background-color: #262936 !important;
+    border-color: #3d4254 !important;
+    color: #F3F1EC !important;
+}
+
+#btn-direct-desvincular:hover {
+    background-color: #323646 !important;
+    border-color: #7F8372 !important;
+}
+
+#btn-direct-eliminar {
+    background-color: rgba(220, 38, 38, 0.12) !important;
+    border-color: rgba(248, 113, 113, 0.35) !important;
+    color: #f87171 !important;
+}
+
+#btn-direct-eliminar:hover {
+    background-color: rgba(220, 38, 38, 0.22) !important;
+    border-color: rgba(248, 113, 113, 0.6) !important;
+}
+

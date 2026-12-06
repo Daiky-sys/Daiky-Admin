@@ -1,0 +1,108 @@
+#task-modal button[onclick*="generarTokenModal"],
+#task-modal button[onclick*="bloquearEquipoModal"],
+#task-modal button[onclick*="solicitarLimpiarAdmin"],
+#task-modal button[onclick*="solicitarApagarEquipo"],
+#task-modal button[onclick*="solicitarDesvincular"],
+#task-modal button[onclick*="solicitarEliminar"] {
+    transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, color 0.18s ease;
+}
+
+#task-modal button[onclick*="generarTokenModal"]:hover,
+#task-modal button[onclick*="bloquearEquipoModal"]:hover,
+#task-modal button[onclick*="solicitarLimpiarAdmin"]:hover,
+#task-modal button[onclick*="solicitarApagarEquipo"]:hover,
+#task-modal button[onclick*="solicitarDesvincular"]:hover,
+#task-modal button[onclick*="solicitarEliminar"]:hover {
+    transform: translateY(-1px);
+}
+
+#task-modal button[onclick*="generarTokenModal"]:active,
+#task-modal button[onclick*="bloquearEquipoModal"]:active,
+#task-modal button[onclick*="solicitarLimpiarAdmin"]:active,
+#task-modal button[onclick*="solicitarApagarEquipo"]:active,
+#task-modal button[onclick*="solicitarDesvincular"]:active,
+#task-modal button[onclick*="solicitarEliminar"]:active {
+    transform: translateY(0) scale(0.97);
+}
+
+
+#btn-copy-token {
+    outline: none;
+}
+
+#btn-copy-token.is-copied svg {
+    color: #526647;
+    animation: iconCheckIn 0.2s ease-out;
+}
+
+@keyframes iconCheckIn {
+    from { opacity: 0; transform: scale(0.75); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+#modal-more-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding-left: 0.375rem;
+    padding-right: 0.375rem;
+}
+
+#modal-more-menu.hidden {
+    display: none !important;
+}
+
+#modal-more-menu button {
+    border: none !important;
+    border-radius: 0.5rem !important;
+    box-shadow: none !important;
+    background-color: transparent;
+}
+
+#modal-more-menu button:hover,
+#modal-more-menu button:active {
+    transform: none !important;
+}
+
+body #modal-more-menu button[onclick*="solicitarLimpiarAdmin"]:hover {
+    background-color: #E0DFD2 !important;
+}
+
+/* Oculto por defecto en computadora */
+.acciones-movil {
+    display: none;
+}
+
+.acciones-movil button {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.btn-secundario-movil {
+  background: transparent;
+  color: inherit;
+}
+
+.btn-peligro-movil {
+  background: rgba(220, 38, 38, 0.12);
+  color: #dc2626;
+  border-color: rgba(220, 38, 38, 0.3);
+}
+
+/* Oculto en computadora */
+.acciones-movil {
+    display: none;
+}
+
+/* Visible en celulares, tablets (incluso en horizontal) y cualquier pantalla táctil */
+@media (hover: none) and (pointer: coarse), (max-width: 1024px) {
+    .acciones-movil {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.625rem;
+    }
+}
