@@ -1,0 +1,89 @@
+.cfg-nav-btn { color: #9FA3AD !important; }
+.cfg-nav-btn:hover:not(.active) { background-color: #272B36 !important; color: #F3F1EC !important; }
+.cfg-nav-btn.active { background-color: #2E3240 !important; color: #F3F1EC !important; }
+
+.cfg-switch { background-color: #323644 !important; }
+.cfg-switch::after { background-color: #F3F1EC !important; }
+.cfg-switch:checked { background-color: #7B8F63 !important; }
+
+/* Switches de Tailwind (peer) en modo oscuro: apagado = oscuro, prendido = Moss con círculo Ivory */
+#config-modal input.peer + div {
+    background-color: #323644 !important;
+    border: 1px solid #464B5E;
+}
+
+#config-modal input.peer + div::after {
+    background-color: #9FA3AD !important;
+}
+
+#config-modal input.peer:checked + div {
+    background-color: #B6B8AB !important;
+    border-color: #B6B8AB;
+}
+
+#config-modal input.peer:checked + div::after {
+    background-color: #F3F1EC !important;
+}
+
+/* Tarjeta seleccionada en modo oscuro */
+#btn-tema-claro.is-active,
+#btn-tema-oscuro.is-active {
+    border-color: #B6B8AB !important;
+    background-color: rgba(182, 184, 171, 0.09) !important;
+    box-shadow: 0 0 0 1px rgba(182, 184, 171, 0.35);
+}
+
+/* Mantener la vista previa de "Claro" siempre clara para distinguirla */
+#btn-tema-claro > div:first-child {
+    background-color: #E0DFD2 !important;
+    border-color: #B6B8AB !important;
+}
+
+#btn-tema-claro > div:first-child > div:first-child {
+    background-color: #F3F1EC !important;
+    border-color: #B6B8AB !important;
+}
+
+#btn-tema-claro > div:first-child > div:last-child > div:first-child {
+    background-color: rgba(60, 62, 74, 0.8) !important;
+}
+
+#btn-tema-claro > div:first-child > div:last-child > div:last-child {
+    background-color: #F3F1EC !important;
+    border-color: #B6B8AB !important;
+}
+
+/* Vista previa de "Oscuro" con Midnight y Moss */
+#btn-tema-oscuro > div:first-child {
+    background-color: #16181E !important;
+    border-color: #323644 !important;
+}
+
+#btn-tema-oscuro > div:first-child > div:first-child {
+    background-color: #20232C !important;
+    border-color: #323644 !important;
+}
+
+#btn-tema-oscuro > div:first-child > div:last-child > div:first-child {
+    background-color: #B6B8AB !important;
+}
+
+#btn-tema-oscuro > div:first-child > div:last-child > div:last-child {
+    background-color: #20232C !important;
+    border-color: #323644 !important;
+}
+
+/* Hover en tarjetas de apariencia dentro del modo oscuro */
+#btn-tema-claro:hover,
+#btn-tema-oscuro:hover {
+    border-color: #B6B8AB !important;
+    background-color: rgba(182, 184, 171, 0.14) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+#btn-tema-claro:hover > div:first-child,
+#btn-tema-oscuro:hover > div:first-child {
+    border-color: rgba(182, 184, 171, 0.65) !important;
+}
+

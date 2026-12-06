@@ -1,0 +1,148 @@
+.pc-menu-btn {
+    color: #9FA6B8;
+}
+.pc-menu-btn:hover {
+    background-color: #2A2F3F;
+    color: #F3F1EC;
+}
+
+.pc-neck,
+.pc-base {
+    background-color: #363C4E;
+}
+
+.pc-name {
+    color: #D8DCE6;
+}
+
+/* Ícono de desvincular dentro del monitor en Ivory suave */
+.pc-sin-vincular .pc-screen svg {
+    color: #565B6B !important;
+    stroke: #565B6B !important;
+}
+
+/* Sin vincular */
+.pc-sin-vincular .pc-screen {
+    background-color: #1A1D26;
+    border-color: #363C4E;
+}
+.pc-sin-vincular:hover .pc-screen {
+    background-color: #202430;
+    border-color: #4A526A;
+    box-shadow: none !important;
+}
+.pc-sin-vincular .pc-neck,
+.pc-sin-vincular .pc-base {
+    background-color: #363C4E;
+}
+
+/* Disponible: azul oscuro */
+.pc-disponible .pc-screen {
+    background-color: #223147;
+    border-color: #4A6FA5;
+}
+.pc-disponible:hover .pc-screen {
+    background-color: #2A3D59;
+    border-color: #658EC7;
+    box-shadow: none !important;
+}
+.pc-disponible .pc-neck,
+.pc-disponible .pc-base {
+    background-color: #4A6FA5;
+}
+
+/* En uso: verde Moss oscuro */
+.pc-uso .pc-screen {
+    background-color: #223026;
+    border-color: #5C7A52;
+}
+.pc-uso:hover .pc-screen {
+    background-color: #293B2E;
+    border-color: #7B8F63;
+    box-shadow: none !important;
+}
+.pc-uso .pc-neck,
+.pc-uso .pc-base {
+    background-color: #5C7A52;
+}
+.pc-pill-uso {
+    background-color: #223026;
+    border-color: #5C7A52;
+    color: #A8C69F;
+}
+
+/* Reporte: ámbar oscuro */
+.pc-reporte .pc-screen {
+    background-color: #36251C;
+    border-color: #9E5B30;
+}
+.pc-reporte:hover .pc-screen {
+    background-color: #422C21;
+    border-color: #C6723B;
+    box-shadow: none !important;
+}
+.pc-reporte .pc-neck,
+.pc-reporte .pc-base {
+    background-color: #9E5B30;
+}
+.pc-pill-reporte {
+    background-color: #36251C;
+    border-color: #9E5B30;
+    color: #E6A980;
+}
+
+/* Filtros superiores y color de cada cuadrito en oscuro */
+.pc-filter-btn {
+    color: #9FA6B8;
+}
+.pc-filter-btn:hover {
+    background-color: #2A2F3F;
+    color: #F3F1EC;
+}
+.pc-filter-btn.is-active {
+    background-color: #2A2F3F;
+    border-color: #464E68;
+    color: #F3F1EC;
+}
+.pc-filter-btn.is-active .pc-filter-box::after {
+    border-color: #F3F1EC;
+}
+
+#pc-filters button[data-filter="sin-vincular"] .pc-filter-box {
+    background-color: #1A1D26 !important;
+    border-color: #6A728A !important;
+}
+
+#pc-filters button[data-filter="disponible"] .pc-filter-box {
+    background-color: #223147 !important;
+    border-color: #5A82BD !important;
+}
+
+#pc-filters button[data-filter="uso"] .pc-filter-box {
+    background-color: #223026 !important;
+    border-color: #6E8F62 !important;
+}
+
+#pc-filters button[data-filter="reporte"] .pc-filter-box {
+    background-color: #36251C !important;
+    border-color: #B86B38 !important;
+}
+
+/* Botón Nuevo Equipo en modo oscuro con Smoke (#9FA3AD) */
+body #view-equipos button[onclick*="crearNuevoEquipo"] {
+    background-color: #9FA3AD !important;
+    border-color: #888D98 !important;
+    color: #1A1D26 !important;
+}
+
+body #view-equipos button[onclick*="crearNuevoEquipo"]:hover {
+    background-color: #AEB2BC !important;
+    border-color: #969BA6 !important;
+    color: #1A1D26 !important;
+}
+
+body #view-equipos button[onclick*="crearNuevoEquipo"] svg,
+body #view-equipos button[onclick*="crearNuevoEquipo"] svg * {
+    color: #1A1D26 !important;
+    stroke: #1A1D26 !important;
+}

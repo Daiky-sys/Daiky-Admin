@@ -1,0 +1,22 @@
+.nav-btn {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0.85rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    background: transparent;
+    border: 1px solid transparent;
+    transition: all 0.18s ease;
+    cursor: pointer;
+}
+
+.nav-btn.active {
+    font-weight: 700;
+}
+
+/* Mover el bloque de marca (logo + Daiky) un poco más a la derecha */
+#app-sidebar > div:first-child {
+    padding-left: 1.25rem !important;
+}
